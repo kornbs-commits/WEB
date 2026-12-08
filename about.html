@@ -5,36 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Who we are — Housing for All</title>
   <meta name="description" content="Housing for All is a social enterprise building systems for housing access in Thailand: the founder, our beliefs, the people we serve and our registered commitments.">
-  <meta name="theme-color" content="#f4f0e9">
-  <link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#efeeea">
   <link rel="alternate" hreflang="en" href="about.html">
   <link rel="alternate" hreflang="th" href="th/about.html">
+  <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Housing for All, home"><b>HOUSING FOR ALL</b><span>Social enterprise</span></a>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Housing for All, home"><i class="dot"></i><b>HOUSING FOR ALL</b></a>
+    <p class="bar-meta mono">Social enterprise — Khon Kaen <span data-clock>--:--</span></p>
     <nav aria-label="Main">
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" data-open="Menu" data-close="Close">Menu</button>
       <ul class="nav-links" id="site-nav">
-        <li><a href="about.html" aria-current="page">Who we are</a></li>
-        <li><a href="model.html">Our model</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" data-n="02" aria-current="page">Who we are</a></li>
+        <li><a href="model.html" data-n="03">Our model</a></li>
+        <li><a href="projects.html" data-n="05">Projects</a></li>
         <li><a class="lang" href="th/about.html" lang="th" hreflang="th" title="ภาษาไทย">ไทย</a></li>
-        <li><a class="btn" href="contact.html">Get involved</a></li>
+        <li><a class="btn" href="contact.html">Get involved <span class="ar">&rarr;</span></a></li>
       </ul>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
   <section class="page-head">
     <div class="wrap">
-      <div class="grid meta"><p class="eyebrow">02 &middot; Who we are</p><p class="eyebrow muted">The founder, our beliefs and the people we serve</p></div>
-      <div class="grid">
+      <div class="grid ph-top">
+        <p class="big" aria-hidden="true">02</p>
+        <div class="ph-meta" data-enter style="--d:.35s"><p class="mono">(02)</p><p class="lbl">Who we are</p><p class="muted">The founder, our beliefs and the people we serve</p></div>
+      </div>
+      <div class="grid ph-body">
         <h1 class="t-display" data-enter>A social enterprise building systems for housing access.</h1>
         <p class="t-lede" data-enter style="--d:.15s"><span class="brand-name">HOUSING FOR ALL</span> brings together people from real estate, engineering, architecture, construction technology, finance and community development. We work alongside families, step by step, to help them reach a secure home.</p>
       </div>
@@ -71,7 +77,7 @@
           <h2>KORN BOOTSITA</h2>
           <p class="eyebrow">Founder &middot; <span class="brand-name">Housing for All Co., Ltd</span></p>
           <hr class="o-rule">
-          <p style="font-size:20px">Korn grew up surrounded by homes. With parents in real estate development, he saw houses of every kind, from the most affordable to the most luxurious. But what mattered most to him was something quieter: the comfort of knowing that if he ever stumbled, there would always be a door open for him to return to.</p>
+          <p class="story" data-highlight>Korn grew up surrounded by homes. With parents in real estate development, he saw houses of every kind, from the most affordable to the most luxurious. But what mattered most to him was something quieter: the comfort of knowing that if he ever stumbled, there would always be a door open for him to return to.</p>
         </div>
       </div>
     </div>
@@ -150,15 +156,13 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="grid f-top">
-      <div class="f-brand">
-        <a class="logo" href="index.html"><b>HOUSING FOR ALL</b><span>Co., Ltd &middot; Social enterprise</span></a>
-        <p>&ldquo;We believe that a home can change an entire family.&rdquo;</p>
-      </div>
-      <div class="f-col"><p class="eyebrow">Site</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
-      <div class="f-col wide"><p class="eyebrow">Contact</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
-      <div class="f-col"><p class="eyebrow">Follow</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
+      <div class="f-brand"><p>Housing is not a product. It is social infrastructure.</p></div>
+      <div class="f-col"><p class="eyebrow">(Site)</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
+      <div class="f-col wide"><p class="eyebrow">(Contact)</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
+      <div class="f-col"><p class="eyebrow">(Follow)</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
     </div>
-    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12 November 2025</span></div>
+    <p class="f-mark" aria-hidden="true"><i class="dot"></i>HOUSING FOR ALL</p>
+    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12.11.2025</span><span>Khon Kaen <span data-clock>--:--</span> GMT+7</span></div>
   </div>
 </footer>
 

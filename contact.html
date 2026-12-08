@@ -5,36 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Get involved — Housing for All</title>
   <meta name="description" content="Families, partners and supporters: join Housing for All's first projects in Khon Kaen, or get in touch.">
-  <meta name="theme-color" content="#f4f0e9">
-  <link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#efeeea">
   <link rel="alternate" hreflang="en" href="contact.html">
   <link rel="alternate" hreflang="th" href="th/contact.html">
+  <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Housing for All, home"><b>HOUSING FOR ALL</b><span>Social enterprise</span></a>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Housing for All, home"><i class="dot"></i><b>HOUSING FOR ALL</b></a>
+    <p class="bar-meta mono">Social enterprise — Khon Kaen <span data-clock>--:--</span></p>
     <nav aria-label="Main">
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" data-open="Menu" data-close="Close">Menu</button>
       <ul class="nav-links" id="site-nav">
-        <li><a href="about.html">Who we are</a></li>
-        <li><a href="model.html">Our model</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" data-n="02">Who we are</a></li>
+        <li><a href="model.html" data-n="03">Our model</a></li>
+        <li><a href="projects.html" data-n="05">Projects</a></li>
         <li><a class="lang" href="th/contact.html" lang="th" hreflang="th" title="ภาษาไทย">ไทย</a></li>
-        <li><a class="btn" href="contact.html" aria-current="page">Get involved</a></li>
+        <li><a class="btn" href="contact.html" aria-current="page">Get involved <span class="ar">&rarr;</span></a></li>
       </ul>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
   <section class="page-head">
     <div class="wrap">
-      <div class="grid meta"><p class="eyebrow">04 &middot; Working together</p><p class="eyebrow muted">Partners, supporters and families</p></div>
-      <div class="grid">
+      <div class="grid ph-top">
+        <p class="big" aria-hidden="true">04</p>
+        <div class="ph-meta" data-enter style="--d:.35s"><p class="mono">(04)</p><p class="lbl">Working together</p><p class="muted">Partners, supporters and families</p></div>
+      </div>
+      <div class="grid ph-body">
         <h1 class="t-display" data-enter>No one can solve this challenge alone.</h1>
         <p class="t-lede" data-enter style="--d:.15s">Every sector has a vital role to play. We are looking for early partners to join our first projects in Khon Kaen.</p>
       </div>
@@ -54,16 +60,17 @@
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow n">04.1</span><span class="eyebrow">How we work</span><span class="eyebrow aside muted">The connector</span></div>
       <div class="title-block" data-reveal><h2 class="t-h2"><span class="brand-name">HOUSING FOR ALL</span> is the connector.</h2></div>
-      <div class="hub" data-reveal>
-        <div><h3>Government</h3><p>Policy, land and infrastructure</p></div>
-        <div><h3>Financial institutions</h3><p>Credit and fair repayment checks</p></div>
-        <div><h3>Investors</h3><p>Returns with measurable impact</p></div>
-        <div><h3>Landowners</h3><p>Land for shared community benefit</p></div>
+      <div class="map">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="6" y1="10" x2="50" y2="50"/><line x1="37" y1="6" x2="50" y2="50"/><line x1="70" y1="13" x2="50" y2="50"/><line x1="3" y1="50" x2="50" y2="50"/><line x1="97" y1="48" x2="50" y2="50"/><line x1="9" y1="88" x2="50" y2="50"/><line x1="42" y1="90" x2="50" y2="50"/><line x1="95" y1="86" x2="50" y2="50"/></svg>
         <div class="core"><h3>HOUSING FOR ALL</h3><p>Connects people, partners and housing options</p></div>
-        <div><h3>Developers and service providers</h3><p>Capital, technology and project management</p></div>
-        <div><h3>Civil society</h3><p>Finds families in need</p></div>
-        <div><h3>Academia</h3><p>Research and legal guidance</p></div>
-        <div><h3>Residents and communities</h3><p>Build savings discipline together</p></div>
+        <div class="node " style="--x:6%;--y:10%"><h3>Government</h3><p>Policy, land and infrastructure</p></div>
+        <div class="node " style="--x:37%;--y:6%"><h3>Financial institutions</h3><p>Credit and fair repayment checks</p></div>
+        <div class="node " style="--x:70%;--y:13%"><h3>Investors</h3><p>Returns with measurable impact</p></div>
+        <div class="node " style="--x:3%;--y:50%"><h3>Landowners</h3><p>Land for shared community benefit</p></div>
+        <div class="node r" style="--x:97%;--y:48%"><h3>Developers and service providers</h3><p>Capital, technology and project management</p></div>
+        <div class="node " style="--x:9%;--y:88%"><h3>Civil society</h3><p>Finds families in need</p></div>
+        <div class="node " style="--x:42%;--y:90%"><h3>Academia</h3><p>Research and legal guidance</p></div>
+        <div class="node r" style="--x:95%;--y:86%"><h3>Residents and communities</h3><p>Build savings discipline together</p></div>
       </div>
     </div>
   </section>
@@ -107,15 +114,13 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="grid f-top">
-      <div class="f-brand">
-        <a class="logo" href="index.html"><b>HOUSING FOR ALL</b><span>Co., Ltd &middot; Social enterprise</span></a>
-        <p>&ldquo;We believe that a home can change an entire family.&rdquo;</p>
-      </div>
-      <div class="f-col"><p class="eyebrow">Site</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
-      <div class="f-col wide"><p class="eyebrow">Contact</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
-      <div class="f-col"><p class="eyebrow">Follow</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
+      <div class="f-brand"><p>Housing is not a product. It is social infrastructure.</p></div>
+      <div class="f-col"><p class="eyebrow">(Site)</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
+      <div class="f-col wide"><p class="eyebrow">(Contact)</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
+      <div class="f-col"><p class="eyebrow">(Follow)</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
     </div>
-    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12 November 2025</span></div>
+    <p class="f-mark" aria-hidden="true"><i class="dot"></i>HOUSING FOR ALL</p>
+    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12.11.2025</span><span>Khon Kaen <span data-clock>--:--</span> GMT+7</span></div>
   </div>
 </footer>
 

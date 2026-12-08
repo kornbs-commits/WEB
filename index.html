@@ -5,208 +5,197 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Housing for All — A secure home, wherever families start from</title>
   <meta name="description" content="Housing for All Co., Ltd is a social enterprise in Khon Kaen, Thailand, working on housing access so every family can have a secure and safe home.">
-  <meta name="theme-color" content="#f4f0e9">
+  <meta name="theme-color" content="#efeeea">
   <meta property="og:title" content="Housing for All Co., Ltd">
   <meta property="og:description" content="A social enterprise working on housing accessibility, so that every family can have secure and safe housing, wherever they are starting from.">
   <meta property="og:image" content="img/pilot-street.jpg">
-  <link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="alternate" hreflang="th" href="th/index.html">
+  <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Housing for All, home"><b>HOUSING FOR ALL</b><span>Social enterprise</span></a>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Housing for All, home"><i class="dot"></i><b>HOUSING FOR ALL</b></a>
+    <p class="bar-meta mono">Social enterprise — Khon Kaen <span data-clock>--:--</span></p>
     <nav aria-label="Main">
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" data-open="Menu" data-close="Close">Menu</button>
       <ul class="nav-links" id="site-nav">
-        <li><a href="about.html">Who we are</a></li>
-        <li><a href="model.html">Our model</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" data-n="02">Who we are</a></li>
+        <li><a href="model.html" data-n="03">Our model</a></li>
+        <li><a href="projects.html" data-n="05">Projects</a></li>
         <li><a class="lang" href="th/index.html" lang="th" hreflang="th" title="ภาษาไทย">ไทย</a></li>
-        <li><a class="btn" href="contact.html">Get involved</a></li>
+        <li><a class="btn" href="contact.html">Get involved <span class="ar">&rarr;</span></a></li>
       </ul>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
-
-  <!-- Hero: the conviction first, the photograph below with room to breathe -->
   <section class="hero">
     <div class="wrap">
-      <div class="grid hero-meta">
-        <p class="eyebrow">Housing for All Co., Ltd</p>
-        <p class="eyebrow muted">Social enterprise</p>
-        <p class="eyebrow muted">Khon Kaen, Thailand</p>
+      <div class="grid hero-top mono">
+        <p><i class="dot o"></i>Housing for All Co., Ltd</p>
+        <p>Social enterprise &middot; Registered 12.11.2025</p>
+        <p>Khon Kaen, Thailand &middot; <span data-clock>--:--</span></p>
       </div>
-      <div class="grid hero-grid">
-        <div class="hero-txt">
-          <h1 class="t-display" data-enter>A home is not just real estate. It is the foundation to stand tall<em>.</em></h1>
-          <p class="t-lede hero-sub" data-enter style="--d:.15s">We are a social enterprise working on housing access, so that every family can have a secure and safe home, wherever they are starting from.</p>
-          <div class="hero-cta" data-enter style="--d:.3s">
-            <a class="btn" href="model.html">How it works <span class="ar">&rarr;</span></a>
-            <a class="btn btn-line" href="contact.html">Get involved</a>
-          </div>
-        </div>
-        <figure class="ph mono r-port hero-photo" data-enter style="--d:.2s">
-          <img src="img/tower-shacks.jpg" alt="A tin-roofed home beside a railway line in Khon Kaen, with a new residential tower rising behind it" width="1522" height="1800" fetchpriority="high">
+      <div class="poster">
+        <span class="l l1">Housing for All</span>
+        <span class="l l2"><span class="num">03</span>Communities</span>
+        <span class="l l3"><span class="num">04</span>Models</span>
+        <span class="l l4"><span class="num">70%</span>Reinvested</span>
+        <span class="l l5">Khon Kaen&mdash;</span>
+        <figure class="thumb">
+          <p class="cap"><span class="mono">(01)</span><span class="mono">Starting again</span></p>
+          <div class="ph"><img src="img/chance.jpg" alt="A woman in a yellow shirt pushes open the door of a half-demolished house, beside a concrete wall marked M018" width="1200" height="900" fetchpriority="high"></div>
         </figure>
+        <span class="pin o" style="--x:57%;--y:4%;--xm:52%;--ym:3%" aria-hidden="true">Nai Mueang</span>
+        <span class="pin " style="--x:86%;--y:25%;--xm:62%;--ym:23%" aria-hidden="true">Sila</span>
+        <span class="pin " style="--x:5%;--y:92%;--xm:42%;--ym:47%" aria-hidden="true">Non Tun</span>
+      </div>
+      <div class="grid hero-foot">
+        <h1><span class="ln"><span>A home is not just real estate.</span></span> <span class="ln"><span>It is the foundation to stand tall<em>.</em></span></span></h1>
+        <div class="side" data-enter style="--d:.7s">
+          <p>We are a social enterprise working on housing access, so that every family can have a secure and safe home, wherever they are starting from.</p>
+          <div class="ctas"><a class="btn" href="model.html">How it works <span class="ar">&rarr;</span></a><a class="arrow-link" href="contact.html">Get involved <span>&rarr;</span></a></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 01 The challenge: three numbers -->
   <section class="sec">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">01</span><span class="eyebrow">The challenge</span><span class="eyebrow aside muted">Locked out of the system</span></div>
-      <div class="title-block" data-reveal>
-        <h2 class="t-h2">Towers keep rising, yet many working families still live without a secure home.</h2>
-      </div>
-      <div class="grid stats">
-        <div class="stat" data-reveal>
-          <span class="t-num">52.4%</span><hr class="o-rule">
-          <p>of Thai workers have no payslip to show a bank: 20.9 million people in informal work.</p>
-          <span class="src">National Statistical Office, 2025</span>
-        </div>
-        <div class="stat" data-reveal>
-          <span class="t-num">7 in 10</span><hr class="o-rule">
-          <p>home-loan applications for homes under &#3647;3 million are rejected.</p>
-          <span class="src">Industry surveys, 2025</span>
-        </div>
-        <div class="stat" data-reveal>
-          <span class="t-num">86.7%</span><hr class="o-rule">
-          <p>household debt to GDP, more and more of it borrowed just for daily spending.</p>
-          <span class="src">Bank of Thailand, end of 2025</span>
-        </div>
-        <p class="quote-line" data-reveal>Housing isn't only a property problem. <b>It's an access problem.</b></p>
+      <div class="sec-head"><span class="eyebrow n">01.1</span><span class="eyebrow">The challenge</span><span class="eyebrow aside muted">Locked out of the system</span></div>
+      <div class="title-block" data-reveal><h2 class="t-h2">Towers keep rising, yet many working families still live without a secure home.</h2></div>
+      <div class="figs">
+        <div class="fig-row" data-reveal><span class="t-num">52.4%</span><p>of Thai workers have no payslip to show a bank: 20.9 million people in informal work.</p><span class="src mono">National Statistical Office, 2025</span></div>
+        <div class="fig-row" data-reveal><span class="t-num">7/10</span><p>home-loan applications for homes under &#3647;3 million are rejected.</p><span class="src mono">Industry surveys, 2025</span></div>
+        <div class="fig-row" data-reveal><span class="t-num">86.7%</span><p>household debt to GDP, more and more of it borrowed just for daily spending.</p><span class="src mono">Bank of Thailand, end of 2025</span></div>
       </div>
     </div>
   </section>
 
-  <!-- The rent trap -->
+  <section class="statement-sec">
+    <div class="wrap"><p class="say" data-highlight>Housing isn't only a property problem. It's an access problem.</p></div>
+  </section>
+
   <section class="sec alt">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">01.1</span><span class="eyebrow">Why the system fails them</span><span class="eyebrow aside muted">The rent trap</span></div>
-      <div class="title-block" data-reveal>
-        <h2 class="t-h2">Many people can pay for a home but can't get into the financial system.</h2>
-      </div>
-      <ol class="trap" style="padding:0;margin:0" data-reveal>
+      <div class="sec-head"><span class="eyebrow n">01.2</span><span class="eyebrow">Why the system fails them</span><span class="eyebrow aside muted">The rent trap</span></div>
+      <div class="title-block" data-reveal><h2 class="t-h2">Many people can pay for a home but can't get into the financial system.</h2></div>
+      <ol class="loop" data-reveal>
         <li><span class="k">01</span><h3>Pays rent every month</h3><p>Rent builds no wealth.</p></li>
         <li><span class="k">02</span><h3>Income isn't on paper</h3><p>No bank statements or credit record.</p></li>
         <li><span class="k">03</span><h3>The loan is refused</h3><p>Even when they can afford the payments.</p></li>
         <li><span class="k">04</span><h3>Back to renting</h3><p>No savings, no credit. The cycle starts again.</p></li>
       </ol>
-      <div class="answer" data-reveal>
-        <span class="eyebrow">Our answer</span>
-        <span>Treat the rent people already pay as proof they can pay, and turn it into a path to ownership.</span>
-      </div>
+      <div class="answer" data-reveal><p class="eyebrow">Our answer</p><p class="say-mono">Treat the rent people already pay as proof they can pay, and turn it into a path to ownership.</p></div>
     </div>
   </section>
 
-  <!-- 02 Our model: four ways into a home -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow n">01.3</span><span class="eyebrow">A chance</span><span class="eyebrow aside muted">Khon Kaen</span></div>
+      <div class="stairs">
+        <div class="step">
+          <figure><div class="ph develop"><img src="img/chance.jpg" alt="A woman in a yellow shirt pushes open the door of a half-demolished house, beside a wall marked M018" width="1200" height="900" loading="lazy"></div></figure>
+          <p class="phrase"><span class="mono">(1/4)</span><b>We offer a chance</b></p>
+        </div>
+        <div class="step">
+          <figure><div class="ph develop"><img src="img/change.jpg" alt="Residents stand among broken walls and cleared rubble, with two dogs in the lane" width="450" height="337" loading="lazy"></div></figure>
+          <p class="phrase"><span class="mono">(2/4)</span><b>to change</b></p>
+        </div>
+        <div class="step">
+          <figure><div class="ph develop"><img src="img/rise.jpg" alt="A man in a straw hat chisels into a concrete wall" width="450" height="337" loading="lazy"></div></figure>
+          <p class="phrase"><span class="mono">(3/4)</span><b>to rise</b></p>
+        </div>
+        <div class="step">
+          <figure><div class="ph develop"><img src="img/restart.jpg" alt="A woman in a yellow shirt looks into a cleared house, a wooden door propped beside her" width="450" height="337" loading="lazy"></div></figure>
+          <p class="phrase"><span class="mono">(4/4)</span><b>and to restart</b></p>
+        </div>
+      </div>
+      <div class="grid stairs-note"><p class="mono">(Beside the railway)</p><p data-reveal>Families living alongside the railway, affected by urban rail expansion, asked <span class="brand-name">HOUSING FOR ALL</span> to study, design and build their new communities.</p></div>
+    </div>
+  </section>
+
   <section class="sec dark">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">02</span><span class="eyebrow">Our model</span><span class="eyebrow aside muted">Four models of housing security</span></div>
-      <div class="title-block" data-reveal>
-        <h2 class="t-h2">Practical ways into a home, and a clear journey from renting to ownership.</h2>
-      </div>
-      <ul class="mlist" data-reveal>
-        <li><a href="model.html#land-sharing" style="--c:var(--m1)">
-          <span class="num">1</span><span class="bar"></span><h3>Leasehold from the state</h3>
-          <span class="tenure muted">Long-term rights on state land</span><span class="fig">Land sharing</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
-        <li><a href="model.html#land-sharing" style="--c:var(--m2)">
-          <span class="num">2</span><span class="bar"></span><h3>Shared ownership</h3>
-          <span class="tenure muted">Held by a cooperative</span><span class="fig">&#3647;100,000 per home</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
-        <li><a href="model.html#rent-to-own" style="--c:var(--m3)">
-          <span class="num">3</span><span class="bar"></span><h3>Rent-to-Own</h3>
-          <span class="tenure muted">No down payment to move in</span><span class="fig">Rent &rarr; Own</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
-        <li><a href="model.html#starter-home" style="--c:var(--orange)">
-          <span class="num">4</span><span class="bar"></span><h3>Ownership, bank-financed</h3>
-          <span class="tenure muted">A starter home on its own plot</span><span class="fig">&#3647;2,485 per month</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <div class="sec-head"><span class="eyebrow n">01.4</span><span class="eyebrow">Our model</span><span class="eyebrow aside muted">Four models of housing security</span></div>
+      <div class="title-block" data-reveal><h2 class="t-h2">Practical ways into a home, and a clear journey from renting to ownership.</h2></div>
+      <ul class="index" data-reveal>
+        <li><a href="model.html#land-sharing" style="--c-col:var(--m1)"><span class="k">01</span><h3><i></i>Leasehold from the state</h3><span class="tenure">Long-term rights on state land</span><span class="fig">Land sharing</span></a></li>
+        <li><a href="model.html#land-sharing" style="--c-col:var(--m2)"><span class="k">02</span><h3><i></i>Shared ownership</h3><span class="tenure">Held by a cooperative</span><span class="fig">&#3647;100,000 / home</span></a></li>
+        <li><a href="model.html#rent-to-own" style="--c-col:var(--m3)"><span class="k">03</span><h3><i></i>Rent-to-Own</h3><span class="tenure">No down payment to move in</span><span class="fig">Rent &rarr; Own</span></a></li>
+        <li><a href="model.html#starter-home" style="--c-col:var(--m4)"><span class="k">04</span><h3><i></i>Ownership, bank-financed</h3><span class="tenure">A starter home on its own plot</span><span class="fig">&#3647;2,485 / month</span></a></li>
       </ul>
     </div>
   </section>
 
-  <!-- Contrast: today and the answer, side by side -->
   <section class="sec">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">03</span><span class="eyebrow">From the railway to a home</span><span class="eyebrow aside muted">Khon Kaen</span></div>
-      <div class="grid diptych">
-        <figure class="d-a" data-reveal>
-          <div class="ph-label"><span class="eyebrow">Today</span><span class="eyebrow muted">Beside the railway</span></div>
-          <div class="ph mono"><img src="img/shacks-tower.jpg" alt="A corrugated-metal home and a plank walkway, with new apartment towers directly behind" width="1334" height="1800" loading="lazy"></div>
-        </figure>
-        <figure class="d-b" data-reveal>
-          <div class="ph-label"><span class="eyebrow">The pilot home</span><span class="eyebrow muted">Model 4</span></div>
-          <div class="ph"><img src="img/pilot-street.jpg" alt="Rendering of the pilot starter homes along a tree-lined street at dusk" width="1601" height="1800" loading="lazy"></div>
-        </figure>
-        <p class="diptych-note t-lede" style="max-width:none" data-reveal>Families living alongside the railway, affected by urban rail expansion, asked <span class="brand-name">HOUSING FOR ALL</span> to study, design and build their new communities.</p>
+      <div class="sec-head"><span class="eyebrow n">01.5</span><span class="eyebrow">Our projects</span><a class="aside link" href="projects.html">All projects</a></div>
+      <div class="grid pposter">
+        <p class="big" aria-hidden="true">03</p>
+        <a class="pp p1" href="projects.html#lang-farm" data-reveal>
+          <p class="cap"><span class="mono">(01)</span><span class="mono">31.08.2026</span></p>
+          <div class="ph mono r-43"><img src="img/lang-farm.jpg" alt="Homes and shared outdoor space in the Thepharak community near Lang Farm" width="1600" height="901" loading="lazy"></div>
+          <h3>Thepharak Development Community (Lang Farm)</h3><p>Nai Mueang &middot; Model 1</p>
+        </a>
+        <div class="ptitle" data-reveal><h2>The pilot home and our first projects, taking shape in Khon Kaen.</h2><a class="arrow-link" href="projects.html">All projects <span>&rarr;</span></a></div>
+        <a class="pp p2" href="projects.html#don-rung-rueang" data-reveal>
+          <p class="cap"><span class="mono">(02)</span><span class="mono">20.08.2026</span></p>
+          <div class="ph mono r-port"><img src="img/don-rung-rueang.jpg" alt="A flooded lane between makeshift homes in Don Rung Rueang community" width="1351" height="1800" loading="lazy"></div>
+          <h3>Don Rung Rueang Community</h3><p>Sila &middot; Model 1</p>
+        </a>
+        <a class="pp p3" href="projects.html#pilot-home" data-reveal>
+          <p class="cap"><span class="mono">(04)</span><span class="mono">Model 4</span></p>
+          <div class="ph  r-port develop"><img src="img/pilot-home.jpg" alt="Rendering of two single-storey pilot homes with timber details and warm interior light" width="1467" height="1800" loading="lazy"></div>
+          <h3>The pilot home</h3><p>&#3647;690,000 for house and land, about &#3647;2,485 a month.</p>
+        </a>
+        <a class="pp p4" href="projects.html#non-tun" data-reveal>
+          <p class="cap"><span class="mono">(03)</span><span class="mono">Details to follow</span></p>
+          <h3>Non Tun</h3><p>The third of our first projects in Khon Kaen.</p>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- 04 Projects -->
   <section class="sec alt">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">04</span><span class="eyebrow">Our projects</span><a class="link aside" href="projects.html">All projects</a></div>
-      <div class="title-block" data-reveal>
-        <h2 class="t-h2">The pilot home and our first projects taking shape in Khon Kaen.</h2>
-      </div>
-      <div class="grid cards">
-        <a class="card" href="projects.html#lang-farm" data-reveal>
-          <div class="ph mono"><img src="img/lang-farm.jpg" alt="Homes and shared outdoor space in the Thepharak community near Lang Farm" width="1600" height="901" loading="lazy"></div>
-          <div class="meta"><span class="eyebrow">Model 1</span><span class="eyebrow muted">Nai Mueang</span></div>
-          <h3>Thepharak Development Community (Lang Farm)</h3>
-          <p>Rail-side families, a housing cooperative and the State Railway of Thailand.</p>
-        </a>
-        <a class="card" href="projects.html#don-rung-rueang" data-reveal>
-          <div class="ph mono"><img src="img/don-rung-rueang.jpg" alt="A flooded lane between makeshift homes in Don Rung Rueang community" width="1351" height="1800" loading="lazy"></div>
-          <div class="meta"><span class="eyebrow">Model 1</span><span class="eyebrow muted">Sila</span></div>
-          <h3>Don Rung Rueang Community</h3>
-          <p>A new community designed with the families who live there now.</p>
-        </a>
-        <a class="card" href="projects.html#pilot-home" data-reveal>
-          <div class="ph"><img src="img/pilot-home.jpg" alt="Rendering of two single-storey pilot homes with timber details and warm interior light" width="1467" height="1800" loading="lazy"></div>
-          <div class="meta"><span class="eyebrow">Model 4</span><span class="eyebrow muted">The pilot home</span></div>
-          <h3>A starter home that families can afford</h3>
-          <p>&#3647;690,000 for house and land, about &#3647;2,485 a month.</p>
-        </a>
+      <div class="post-top"><span>Housing for All</span><span>Social enterprise</span></div>
+      <div class="grid post">
+        <p class="say-mono" data-reveal>70% of net profit, at minimum, will go to social activities and projects &mdash; community development, vocational training, education and environmental conservation.</p>
+        <figure class="bleed" data-reveal><div class="ph"><img src="img/rebuild.jpg" alt="Residents clear rubble between concrete posts where homes once stood, with wooden houses behind" width="693" height="707" loading="lazy"></div></figure>
+        <div class="big70" data-reveal><span class="t-num">70%</span><span class="mono">Source: certified company objectives, Department of Business Development, 12.11.2025</span></div>
       </div>
     </div>
   </section>
 
-  <!-- Commitment -->
+  <section class="earth">
+    <div class="wrap e-top"><a href="https://housingforallthailand.org" rel="noopener">housingforallthailand.org</a><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></div>
+    <div class="wrap"><p class="believe" data-reveal>We believe that &mdash; a home can change an entire family</p></div>
+  </section>
+
   <section class="sec">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">05</span><span class="eyebrow">Registered commitments</span><span class="eyebrow aside muted">Written into our objectives</span></div>
-      <div class="grid commit" data-reveal>
-        <span class="t-num">70%</span>
-        <div class="txt"><p>of net profit, at minimum, is dedicated directly to community development, job training, education and environmental initiatives.</p></div>
-        <span class="src">Source: certified company objectives, Department of Business Development, 12 November 2025</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Get involved -->
-  <section class="sec dark">
-    <div class="wrap">
-      <div class="sec-head"><span class="eyebrow n">06</span><span class="eyebrow">Get involved</span><span class="eyebrow aside muted">Khon Kaen pilot</span></div>
-      <div class="grid" style="row-gap:40px;margin-bottom:clamp(48px,6vw,80px)">
+      <div class="sec-head"><span class="eyebrow n">01.6</span><span class="eyebrow">Get involved</span><span class="eyebrow aside muted">Khon Kaen pilot</span></div>
+      <div class="grid" style="row-gap:28px;margin-bottom:clamp(56px,7vw,112px)">
         <h2 class="t-h2" style="grid-column:1/9" data-reveal>No one can solve this challenge alone.</h2>
-        <p class="t-lede" style="grid-column:1/8;margin:0" data-reveal>Every sector has a vital role to play. We are looking for early partners to join our first projects in Khon Kaen.</p>
+        <p class="t-lede" style="grid-column:1/7;margin:0" data-reveal>Every sector has a vital role to play. We are looking for early partners to join our first projects in Khon Kaen.</p>
       </div>
       <div class="grid cols">
         <div class="col col-3" data-reveal><span class="k">01</span><h3>Families</h3><p>Share your situation with us, and we will help you find the housing option that fits your family best.</p></div>
         <div class="col col-3" data-reveal><span class="k">02</span><h3>Partners</h3><p>Government agencies, landowners, banks, developers and civil society, each bringing their own strengths.</p></div>
         <div class="col col-3" data-reveal><span class="k">03</span><h3>Supporters</h3><p>Support our pilot to prove that this housing model works and can scale up.</p></div>
       </div>
-      <div style="margin-top:clamp(48px,6vw,72px);display:flex;gap:10px;flex-wrap:wrap" data-reveal>
+      <div style="margin-top:clamp(48px,6vw,80px);display:flex;gap:24px;flex-wrap:wrap;align-items:center" data-reveal>
         <a class="btn" href="contact.html">Get in touch <span class="ar">&rarr;</span></a>
-        <a class="btn btn-line" href="about.html">Who we are</a>
+        <a class="arrow-link" href="about.html">Who we are <span>&rarr;</span></a>
       </div>
     </div>
   </section>
@@ -215,15 +204,13 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="grid f-top">
-      <div class="f-brand">
-        <a class="logo" href="index.html"><b>HOUSING FOR ALL</b><span>Co., Ltd &middot; Social enterprise</span></a>
-        <p>&ldquo;We believe that a home can change an entire family.&rdquo;</p>
-      </div>
-      <div class="f-col"><p class="eyebrow">Site</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
-      <div class="f-col wide"><p class="eyebrow">Contact</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
-      <div class="f-col"><p class="eyebrow">Follow</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
+      <div class="f-brand"><p>Housing is not a product. It is social infrastructure.</p></div>
+      <div class="f-col"><p class="eyebrow">(Site)</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
+      <div class="f-col wide"><p class="eyebrow">(Contact)</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
+      <div class="f-col"><p class="eyebrow">(Follow)</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
     </div>
-    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12 November 2025</span></div>
+    <p class="f-mark" aria-hidden="true"><i class="dot"></i>HOUSING FOR ALL</p>
+    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12.11.2025</span><span>Khon Kaen <span data-clock>--:--</span> GMT+7</span></div>
   </div>
 </footer>
 

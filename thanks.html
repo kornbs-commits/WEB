@@ -5,28 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Thank you — Housing for All</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f4f0e9">
+  <meta name="theme-color" content="#efeeea">
   <link rel="alternate" hreflang="en" href="thanks.html">
   <link rel="alternate" hreflang="th" href="th/thanks.html">
+  <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="Housing for All, home"><b>HOUSING FOR ALL</b><span>Social enterprise</span></a>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Housing for All, home"><i class="dot"></i><b>HOUSING FOR ALL</b></a>
+    <p class="bar-meta mono">Social enterprise — Khon Kaen <span data-clock>--:--</span></p>
     <nav aria-label="Main">
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" data-open="Menu" data-close="Close">Menu</button>
       <ul class="nav-links" id="site-nav">
-        <li><a href="about.html">Who we are</a></li>
-        <li><a href="model.html">Our model</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" data-n="02">Who we are</a></li>
+        <li><a href="model.html" data-n="03">Our model</a></li>
+        <li><a href="projects.html" data-n="05">Projects</a></li>
         <li><a class="lang" href="th/thanks.html" lang="th" hreflang="th" title="ภาษาไทย">ไทย</a></li>
-        <li><a class="btn" href="contact.html">Get involved</a></li>
+        <li><a class="btn" href="contact.html">Get involved <span class="ar">&rarr;</span></a></li>
       </ul>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
