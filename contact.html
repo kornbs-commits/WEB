@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Studio Name</title>
+  <meta name="description" content="Start a project with Studio Name.">
+  <meta name="theme-color" content="#efede8">
+  <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Studio Name</a>
+    <nav aria-label="Main">
+      <button class="menu-toggle mono" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <ul class="nav-links mono" id="site-nav">
+        <li><a href="index.html">Index</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-meta mono muted"><span>Local time</span><span data-clock>00:00:00</span></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <div class="grid12 hero-meta mono" style="margin-bottom:clamp(32px,5vw,72px)">
+        <span>(04) Contact</span><span>New projects</span><span>Reply in 2 days</span><span class="muted">Form &darr;</span>
+      </div>
+      <h1 class="page-title" data-enter>Contact<span class="red">.</span></h1>
+      <div class="grid12 page-intro">
+        <span class="mono muted">Tell us about it</span>
+        <p class="lede" data-enter style="--d:.2s">Placeholder: a line about the projects you take on and what to include in a first message.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap grid12 contact-grid">
+      <!-- Netlify Forms: works as-is on Netlify. On Vercel, point action at a form service (e.g. Formspree). -->
+      <form class="contact-form" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+
+        <div class="field-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <fieldset class="choice">
+          <legend>What do you need?</legend>
+          <input type="radio" id="s1" name="service" value="Identity" checked><label for="s1">Identity</label>
+          <input type="radio" id="s2" name="service" value="Editorial"><label for="s2">Editorial</label>
+          <input type="radio" id="s3" name="service" value="Digital"><label for="s3">Digital</label>
+          <input type="radio" id="s4" name="service" value="Other"><label for="s4">Something else</label>
+        </fieldset>
+        <div class="field-row">
+          <label for="message">Project</label>
+          <textarea id="message" name="message" required placeholder="A few lines about the project, timing and budget"></textarea>
+        </div>
+        <div><button class="btn" type="submit">Send message <span class="arrow">&rarr;</span></button></div>
+      </form>
+
+      <aside class="contact-aside">
+        <div>
+          <p class="mono muted">Email</p>
+          <a class="u-link" href="mailto:hello@example.com" style="font-size:clamp(22px,2.2vw,32px);letter-spacing:-0.03em;font-weight:600">hello@example.com</a>
+        </div>
+        <div>
+          <p class="mono muted">Studio</p>
+          <p class="coords" aria-label="Placeholder coordinates">00&deg;00&prime;00&Prime;N<br>00&deg;00&prime;00&Prime;E</p>
+          <p class="mono">Placeholder district, City</p>
+        </div>
+        <div class="mono">
+          <p class="muted">Elsewhere</p>
+          <a class="u-link" href="#">Instagram</a><br>
+          <a class="u-link" href="#">Behance</a><br>
+          <a class="u-link" href="#">LinkedIn</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap grid12 foot mono">
+    <span>&copy; <span data-year>2026</span> Studio Name</span>
+    <span class="muted">Portfolio &mdash; Vol. 01</span>
+    <a class="u-link" href="mailto:hello@example.com">hello@example.com</a>
+    <a class="u-link" href="#top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
