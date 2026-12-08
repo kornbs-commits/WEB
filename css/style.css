@@ -14,6 +14,13 @@
   font-display: swap;
 }
 @font-face {
+  font-family: "Noto Sans Thai";
+  src: url("../fonts/noto-sans-thai-thai-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+@font-face {
   font-family: "Source Sans 3";
   src: url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
   font-weight: 200 900;
@@ -41,8 +48,8 @@
   --pad: clamp(20px, 4vw, 64px);
   --gap: clamp(14px, 1.8vw, 28px);
   --ease: cubic-bezier(0.22, 0.61, 0.2, 1);
-  --head: "Montserrat", "Helvetica Neue", Arial, sans-serif;
-  --body: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --head: "Montserrat", "Noto Sans Thai", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Sans 3", "Noto Sans Thai", "Helvetica Neue", Arial, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -425,6 +432,35 @@ a:hover .ph img, .ph-zoom:hover img { transform: scale(1.03); }
 [data-enter] { animation: rise 1s var(--ease) both; animation-delay: var(--d, 0s); }
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 
+/* ---------- Language switch ---------- */
+.nav-links a.lang { font-family: var(--head); font-weight: 600; letter-spacing: .08em; border: 1px solid var(--rule); padding: 6px 10px; }
+.nav-links a.lang::after { display: none; }
+.nav-links a.lang:hover { border-color: var(--ink); }
+
+/* ---------- Thai typography ----------
+   Thai has no capitals and reads poorly with wide tracking, and its vowel
+   and tone marks need more line height. Small labels go up a size. */
+:lang(th) body, body:lang(th) { line-height: 1.75; }
+:lang(th) .eyebrow, :lang(th) .caps, :lang(th) .btn, :lang(th) .link,
+:lang(th) .nav-links a:not(.btn), :lang(th) .f-row label, :lang(th) .f-choice legend, :lang(th) .f-choice label,
+:lang(th) .model-top .keys span, :lang(th) .proj dt, :lang(th) .road .when, :lang(th) .pending,
+:lang(th) .gap-table tbody th, :lang(th) .gap-table thead .fill small, :lang(th) .trap .k {
+  letter-spacing: 0.02em; text-transform: none;
+}
+:lang(th) .eyebrow { font-size: 14px; font-weight: 600; }
+:lang(th) .nav-links a:not(.btn), :lang(th) .btn, :lang(th) .link { font-size: 15px; letter-spacing: 0.01em; }
+:lang(th) .f-row label, :lang(th) .f-choice legend, :lang(th) .proj dt, :lang(th) .model-top .keys span,
+:lang(th) .gap-table tbody th, :lang(th) .road .when, :lang(th) .pending { font-size: 14px; }
+:lang(th) .f-choice label { font-size: 15px; }
+:lang(th) .t-display { letter-spacing: 0; line-height: 1.3; }
+:lang(th) .hero h1 { line-height: 1.3; }
+:lang(th) .t-h2, :lang(th) .pull, :lang(th) .quote-line, :lang(th) .commit .txt p, :lang(th) .f-brand p { letter-spacing: 0; line-height: 1.45; }
+:lang(th) .t-h3, :lang(th) h3 { letter-spacing: 0; line-height: 1.45; }
+:lang(th) .t-lede { line-height: 1.7; }
+:lang(th) .brand-name, :lang(th) .logo b, :lang(th) .founder h2 { letter-spacing: 0.14em; }
+:lang(th) .logo span { letter-spacing: 0.06em; font-size: 11px; }
+.nav-links a.lang:lang(en) { letter-spacing: .12em; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
   .nav-links { gap: 18px; }
@@ -499,3 +535,6 @@ a:hover .ph img, .ph-zoom:hover img { transform: scale(1.03); }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* Keep a Thai word or phrase on one line (Thai has no spaces between words). */
+.nw { white-space: nowrap; }
