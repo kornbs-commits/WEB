@@ -3,101 +3,116 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact — Studio Name</title>
-  <meta name="description" content="Start a project with Studio Name.">
-  <meta name="theme-color" content="#efede8">
-  <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Get involved — Housing for All</title>
+  <meta name="description" content="Families, partners and supporters: join Housing for All's first projects in Khon Kaen, or get in touch.">
+  <meta name="theme-color" content="#f4f0e9">
+  <link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body id="top">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="index.html">Studio Name</a>
+    <a class="logo" href="index.html" aria-label="Housing for All, home"><b>HOUSING FOR ALL</b><span>Social enterprise</span></a>
     <nav aria-label="Main">
-      <button class="menu-toggle mono" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <ul class="nav-links mono" id="site-nav">
-        <li><a href="index.html">Index</a></li>
-        <li><a href="work.html">Work</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <ul class="nav-links" id="site-nav">
+        <li><a href="about.html">Who we are</a></li>
+        <li><a href="model.html">Our model</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="btn" href="contact.html" aria-current="page">Get involved</a></li>
       </ul>
     </nav>
-    <div class="nav-meta mono muted"><span>Local time</span><span data-clock>00:00:00</span></div>
   </div>
 </header>
 
 <main id="main">
   <section class="page-head">
     <div class="wrap">
-      <div class="grid12 hero-meta mono" style="margin-bottom:clamp(32px,5vw,72px)">
-        <span>(04) Contact</span><span>New projects</span><span>Reply in 2 days</span><span class="muted">Form &darr;</span>
-      </div>
-      <h1 class="page-title" data-enter>Contact<span class="red">.</span></h1>
-      <div class="grid12 page-intro">
-        <span class="mono muted">Tell us about it</span>
-        <p class="lede" data-enter style="--d:.2s">Placeholder: a line about the projects you take on and what to include in a first message.</p>
+      <div class="grid meta"><p class="eyebrow">04 &middot; Working together</p><p class="eyebrow muted">Partners, supporters and families</p></div>
+      <div class="grid">
+        <h1 class="t-display" data-enter>No one can solve this challenge alone.</h1>
+        <p class="t-lede" data-enter style="--d:.15s">Every sector has a vital role to play. We are looking for early partners to join our first projects in Khon Kaen.</p>
       </div>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:0">
-    <div class="wrap grid12 contact-grid">
-      <!-- Netlify Forms: works as-is on Netlify. On Vercel, point action at a form service (e.g. Formspree). -->
-      <form class="contact-form" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="contact">
-        <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+  <section class="sec sec-tight">
+    <div class="wrap grid cols">
+      <div class="col col-3" data-reveal><span class="k">01</span><h3>Families</h3><p>Share your situation with us, and we will help you find the housing option that fits your family best.</p></div>
+      <div class="col col-3" data-reveal><span class="k">02</span><h3>Partners</h3><p>Government agencies, landowners, banks, developers and civil society, each bringing their own strengths.</p></div>
+      <div class="col col-3" data-reveal><span class="k">03</span><h3>Supporters</h3><p>Support our pilot to prove that this housing model works and can scale up.</p></div>
+    </div>
+  </section>
 
-        <div class="field-row">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="field-row">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-        </div>
-        <fieldset class="choice">
-          <legend>What do you need?</legend>
-          <input type="radio" id="s1" name="service" value="Identity" checked><label for="s1">Identity</label>
-          <input type="radio" id="s2" name="service" value="Editorial"><label for="s2">Editorial</label>
-          <input type="radio" id="s3" name="service" value="Digital"><label for="s3">Digital</label>
-          <input type="radio" id="s4" name="service" value="Other"><label for="s4">Something else</label>
-        </fieldset>
-        <div class="field-row">
-          <label for="message">Project</label>
-          <textarea id="message" name="message" required placeholder="A few lines about the project, timing and budget"></textarea>
-        </div>
-        <div><button class="btn" type="submit">Send message <span class="arrow">&rarr;</span></button></div>
-      </form>
+  <!-- The connector -->
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow n">04.1</span><span class="eyebrow">How we work</span><span class="eyebrow aside muted">The connector</span></div>
+      <div class="title-block" data-reveal><h2 class="t-h2"><span class="brand-name">HOUSING FOR ALL</span> is the connector.</h2></div>
+      <div class="hub" data-reveal>
+        <div><h3>Government</h3><p>Policy, land and infrastructure</p></div>
+        <div><h3>Financial institutions</h3><p>Credit and fair repayment checks</p></div>
+        <div><h3>Investors</h3><p>Returns with measurable impact</p></div>
+        <div><h3>Landowners</h3><p>Land for shared community benefit</p></div>
+        <div class="core"><h3>HOUSING FOR ALL</h3><p>Connects people, partners and housing options</p></div>
+        <div><h3>Developers and service providers</h3><p>Capital, technology and project management</p></div>
+        <div><h3>Civil society</h3><p>Finds families in need</p></div>
+        <div><h3>Academia</h3><p>Research and legal guidance</p></div>
+        <div><h3>Residents and communities</h3><p>Build savings discipline together</p></div>
+      </div>
+    </div>
+  </section>
 
-      <aside class="contact-aside">
-        <div>
-          <p class="mono muted">Email</p>
-          <a class="u-link" href="mailto:hello@example.com" style="font-size:clamp(22px,2.2vw,32px);letter-spacing:-0.03em;font-weight:600">hello@example.com</a>
-        </div>
-        <div>
-          <p class="mono muted">Studio</p>
-          <p class="coords" aria-label="Placeholder coordinates">00&deg;00&prime;00&Prime;N<br>00&deg;00&prime;00&Prime;E</p>
-          <p class="mono">Placeholder district, City</p>
-        </div>
-        <div class="mono">
-          <p class="muted">Elsewhere</p>
-          <a class="u-link" href="#">Instagram</a><br>
-          <a class="u-link" href="#">Behance</a><br>
-          <a class="u-link" href="#">LinkedIn</a>
-        </div>
-      </aside>
+  <!-- Contact -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow n">04.2</span><span class="eyebrow">Contact</span><span class="eyebrow aside muted">We reply by email</span></div>
+      <div class="grid form-grid">
+        <!-- Netlify Forms: works as-is on Netlify. On another host, point action at a form service. -->
+        <form class="form" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field" data-reveal>
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+          <fieldset class="f-choice">
+            <legend>I am contacting you as</legend>
+            <input type="radio" id="r1" name="role" value="Family" checked><label for="r1">A family</label>
+            <input type="radio" id="r2" name="role" value="Partner"><label for="r2">A partner</label>
+            <input type="radio" id="r3" name="role" value="Supporter"><label for="r3">A supporter</label>
+            <input type="radio" id="r4" name="role" value="Media"><label for="r4">Media</label>
+          </fieldset>
+          <div class="f-row"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="f-row"><label for="org">Organisation (optional)</label><input id="org" name="organisation" type="text" autocomplete="organization"></div>
+          <div class="f-row"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="f-row"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="f-row"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <div><button class="btn" type="submit">Send message <span class="ar">&rarr;</span></button></div>
+        </form>
+
+        <aside class="contact-aside" data-reveal>
+          <div><p class="eyebrow">Email</p><a class="big" href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></div>
+          <div><p class="eyebrow">Phone</p><a class="big" href="tel:+66661301401">+66 66 130 1401</a></div>
+          <div><p class="eyebrow">Based in</p><p class="big" style="font-family:var(--head);font-size:22px;margin:0">Khon Kaen, Thailand</p></div>
+          <div><p class="eyebrow">Follow</p><a class="link" href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a>&nbsp;&nbsp;&nbsp;<a class="link" href="https://housingforallthailand.org" rel="noopener">Website</a></div>
+          <figure class="ph mono r-43" style="margin-top:8px"><img src="img/viaduct-tower.jpg" alt="The elevated railway viaduct passing over rail-side homes and gardens, with a tower in the distance" width="1601" height="1800" loading="lazy"></figure>
+        </aside>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap grid12 foot mono">
-    <span>&copy; <span data-year>2026</span> Studio Name</span>
-    <span class="muted">Portfolio &mdash; Vol. 01</span>
-    <a class="u-link" href="mailto:hello@example.com">hello@example.com</a>
-    <a class="u-link" href="#top">Back to top &uarr;</a>
+  <div class="wrap">
+    <div class="grid f-top">
+      <div class="f-brand">
+        <a class="logo" href="index.html"><b>HOUSING FOR ALL</b><span>Co., Ltd &middot; Social enterprise</span></a>
+        <p>&ldquo;We believe that a home can change an entire family.&rdquo;</p>
+      </div>
+      <div class="f-col"><p class="eyebrow">Site</p><ul><li><a href="about.html">Who we are</a></li><li><a href="model.html">Our model</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Get involved</a></li></ul></div>
+      <div class="f-col wide"><p class="eyebrow">Contact</p><ul><li><a href="mailto:housing4all.1@gmail.com">housing4all.1@gmail.com</a></li><li><a href="tel:+66661301401">+66 66 130 1401</a></li><li>Khon Kaen, Thailand</li></ul></div>
+      <div class="f-col"><p class="eyebrow">Follow</p><ul><li><a href="https://www.instagram.com/housingforallthailand/" rel="noopener">Instagram</a></li><li><a href="https://housingforallthailand.org" rel="noopener">Website</a></li></ul></div>
+    </div>
+    <div class="f-bottom"><span>&copy; <span data-year>2026</span> Housing for All Co., Ltd</span><span>Registered social enterprise &middot; 12 November 2025</span></div>
   </div>
 </footer>
 
